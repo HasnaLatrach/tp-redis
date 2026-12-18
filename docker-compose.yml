@@ -1,0 +1,17 @@
+# MongoDB + Redis pour le TP
+# Démarrer : docker compose up -d    |    Arrêter : docker compose down
+services:
+  mongodb:
+    image: mongo:8
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  redis:
+    image: redis:8
+    ports:
+      - "6379:6379"
+
+volumes:
+  mongo-data:
